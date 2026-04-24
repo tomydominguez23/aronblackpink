@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WFF - World Freestyle Fantasy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="ambient-glow" aria-hidden="true">
+      <div class="ambient-glow__orb ambient-glow__orb--a"></div>
+      <div class="ambient-glow__orb ambient-glow__orb--b"></div>
+      <div class="ambient-glow__orb ambient-glow__orb--c"></div>
+    </div>
+
+    <!-- Portada marketing (primera impresión) -->
+    <div class="landing landing--cesar" id="landing">
+      <div class="landing-promo-bar">
+        <span class="landing-promo-bar__dot" aria-hidden="true"></span>
+        <p class="landing-promo-bar__text">
+          <strong>Oferta fantasy:</strong> primeras predicciones de la semana con bonus visual de puntos · Mercados
+          abiertos 24/7
+        </p>
+        <span class="landing-promo-bar__tag">WFF</span>
+      </div>
+
+      <div class="landing-hero-mega">
+      <header class="landing-top">
+        <div class="landing-brand">
+          <span class="landing-brand-mark">W</span>
+          <span class="landing-brand-text">WFF</span>
+          <span class="landing-brand-tag">Fantasy freestyle</span>
+        </div>
+        <nav class="landing-top-actions" aria-label="Acciones portada">
+          <a class="landing-link" href="#como-funciona">Cómo funciona</a>
+          <a class="landing-link" href="#eventos-destacados">Eventos</a>
+          <button type="button" class="btn-landing-ghost" id="landingEnterTop">Entrar</button>
+          <button type="button" class="btn-landing-primary" id="landingEnterTopMain">Comenzar</button>
+        </nav>
+      </header>
+
+      <section class="landing-hero">
+        <div class="landing-hero-copy">
+          <p class="landing-eyebrow">
+            <span class="landing-live-dot" aria-hidden="true"></span> Temporada 2026 activa
+          </p>
+          <h1 class="landing-title">
+            Predicciones, ranking y premios<br />
+            <span class="landing-title-accent">en el mundo del freestyle</span>
+          </h1>
+          <p class="landing-lead">
+            La experiencia tipo sportsbook que ya conoces, aplicada a batallas y eventos reales. Coins
+            virtuales, comunidad y recompensas — sin apuestas con dinero real.
+          </p>
+          <div class="landing-hero-cta">
+            <button type="button" class="btn-landing-primary btn-landing-xl" id="landingEnterHero">
+              Entrar a la plataforma
+            </button>
+            <button type="button" class="btn-landing-ghost btn-landing-xl" id="landingScrollFeatures">
+              Ver qué ofrece WFF
+            </button>
+          </div>
+          <ul class="landing-trust">
+            <li>Gratis para empezar</li>
+            <li>Ranking en vivo</li>
+            <li>Premios canjeables</li>
+          </ul>
+        </div>
+        <div class="landing-hero-visual" aria-hidden="true">
+          <div class="landing-hero-main-photo">
+            <img
+              src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=75"
+              alt=""
+              width="900"
+              height="1120"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="landing-hero-photo-badge">Escenario · Batallas en vivo</span>
+          </div>
+          <div class="landing-card-stack">
+            <div class="landing-fake-card landing-fake-card--1">
+              <img
+                class="landing-fake-thumb"
+                src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=75"
+                alt=""
+                width="600"
+                height="320"
+                loading="lazy"
+              />
+              <span class="landing-fake-label">Próximo evento</span>
+              <strong>Red Bull Batalla</strong>
+              <span class="landing-fake-meta">Clasificatoria · Chile</span>
+            </div>
+            <div class="landing-fake-card landing-fake-card--2">
+              <img
+                class="landing-fake-thumb"
+                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=75"
+                alt=""
+                width="600"
+                height="320"
+                loading="lazy"
+              />
+              <span class="landing-fake-label">Tu posición</span>
+              <strong>#4 global</strong>
+              <span class="landing-fake-meta">+320 pts esta semana</span>
+            </div>
+            <div class="landing-fake-card landing-fake-card--3">
+              <img
+                class="landing-fake-thumb"
+                src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&w=600&q=75"
+                alt=""
+                width="600"
+                height="320"
+                loading="lazy"
+              />
+              <span class="landing-fake-label">Coins</span>
+              <strong>2.000</strong>
+              <span class="landing-fake-meta">Listos para jugar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <section class="landing-stats" aria-label="Cifras ilustrativas">
+        <div class="landing-stat">
+          <span class="landing-stat-value">+12</span>
+          <span class="landing-stat-label">Eventos fantasy</span>
+        </div>
+        <div class="landing-stat">
+          <span class="landing-stat-value">24/7</span>
+          <span class="landing-stat-label">Mercados abiertos</span>
+        </div>
+        <div class="landing-stat">
+          <span class="landing-stat-value">100%</span>
+          <span class="landing-stat-label">Enfoque comunidad</span>
+        </div>
+      </section>
+
+      <div class="category-rail-wrap">
+        <p class="category-rail-label">Explora</p>
+        <div class="category-rail" role="list">
+          <span class="category-chip category-chip--live" role="listitem">En vivo</span>
+          <span class="category-chip" role="listitem">1 vs 1</span>
+          <span class="category-chip" role="listitem">Réplica</span>
+          <span class="category-chip" role="listitem">Red Bull</span>
+          <span class="category-chip" role="listitem">Nacional Chile</span>
+          <span class="category-chip" role="listitem">Ranking</span>
+          <span class="category-chip" role="listitem">Premios</span>
+          <span class="category-chip" role="listitem">Coins</span>
+          <span class="category-chip" role="listitem">Comunidad</span>
+        </div>
+      </div>
+
+      <section class="landing-features" id="como-funciona">
+        <h2 class="landing-section-title">Diseñado para enganchar como una web pro</h2>
+        <p class="landing-section-lead">
+          Portada clara, panel lateral siempre a mano y flujo tipo casa de apuestas — pero en fantasy
+          competitivo.
+        </p>
+        <div class="landing-feature-grid">
+          <article class="landing-feature">
+            <div class="landing-feature-photo-wrap">
+              <img
+                class="landing-feature-photo"
+                src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=800&q=75"
+                alt=""
+                width="800"
+                height="520"
+                loading="lazy"
+              />
+            </div>
+            <div class="landing-feature-body">
+              <div class="landing-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M12 3l7 4v10l-7 4-7-4V7l7-4z" />
+                  <path d="M12 12l7-4M12 12v10M12 12L5 8" />
+                </svg>
+              </div>
+              <h3>Predicciones por batalla</h3>
+              <p>Arma tu jugada por evento, suma puntos y mira el historial como en un ticket digital.</p>
+            </div>
+          </article>
+          <article class="landing-feature">
+            <div class="landing-feature-photo-wrap">
+              <img
+                class="landing-feature-photo"
+                src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=75"
+                alt=""
+                width="800"
+                height="520"
+                loading="lazy"
+              />
+            </div>
+            <div class="landing-feature-body">
+              <div class="landing-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M4 19V5M8 19V9M12 19v-6M16 19V7M20 19v-4" />
+                </svg>
+              </div>
+              <h3>Ranking que presiona</h3>
+              <p>Sube posiciones, compite con la comunidad y presume tu puesto en el top global.</p>
+            </div>
+          </article>
+          <article class="landing-feature">
+            <div class="landing-feature-photo-wrap">
+              <img
+                class="landing-feature-photo"
+                src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&w=800&q=75"
+                alt=""
+                width="800"
+                height="520"
+                loading="lazy"
+              />
+            </div>
+            <div class="landing-feature-body">
+              <div class="landing-feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.75">
+                  <path d="M12 3l2.4 7.4H22l-6 4.6 2.3 7L12 17.8 5.7 22l2.3-7-6-4.6h7.6L12 3z" />
+                </svg>
+              </div>
+              <h3>Premios y Coins</h3>
+              <p>Canjea recompensas con Coins virtuales y recarga packs cuando quieras seguir en racha.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="landing-events-teaser" id="eventos-destacados">
+        <h2 class="landing-section-title">Próximos escenarios</h2>
+        <p class="landing-section-lead">Los mismos eventos que verás dentro del panel: batallas reales, fantasy tuyo.</p>
+        <div class="landing-event-photos">
+          <figure class="landing-event-figure">
+            <span class="tile-badge tile-badge--hot">Destacado</span>
+            <img
+              src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=75"
+              alt="Micrófono y energía de batalla"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <figcaption>Red Bull Batalla · Clasificatoria Chile</figcaption>
+          </figure>
+          <figure class="landing-event-figure">
+            <span class="tile-badge tile-badge--new">Popular</span>
+            <img
+              src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=75"
+              alt="Público en evento de música en vivo"
+              width="900"
+              height="600"
+              loading="lazy"
+            />
+            <figcaption>Nacional Chile · Batallas de gallos</figcaption>
+          </figure>
+        </div>
+        <div class="landing-teaser-badges">
+          <span class="landing-teaser-badge">Batallas 1vs1</span>
+          <span class="landing-teaser-badge">Réplica</span>
+          <span class="landing-teaser-badge">Nacional Chile</span>
+        </div>
+      </section>
+
+      <footer class="landing-footer">
+        <p class="landing-footer-note">
+          WFF usa moneda virtual. No es operador de apuestas; los Coins no tienen valor monetario ni canje en
+          dinero.
+        </p>
+        <button type="button" class="btn-landing-primary btn-landing-xl" id="landingEnterFooter">
+          Llévame al panel
+        </button>
+      </footer>
+    </div>
+
+    <!-- Aplicación (panel + menú lateral) -->
+    <div class="app-shell" id="appShell" hidden>
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="btn-portada" id="backToLanding" title="Volver a la portada">
+            ← Portada
+          </button>
+          <div class="brand" aria-label="WFF">
+            <span class="brand-mark">W</span>
+            <span class="brand-text">WFF</span>
+          </div>
+          <span class="brand-tag">Fantasy</span>
+        </div>
+
+        <div class="topbar-center">
+          <span class="live-pill" title="Mercados disponibles">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="live-text">En vivo</span>
+          </span>
+          <span class="live-caption">Mercados activos</span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="stat-chip stat-chip--coins">
+            <span class="stat-chip-icon" aria-hidden="true">◈</span>
+            <div class="stat-chip-body">
+              <span class="stat-chip-label">Coins</span>
+              <strong class="stat-chip-value" id="coinsBalance">0</strong>
+            </div>
+          </div>
+          <div class="stat-chip stat-chip--rank">
+            <span class="stat-chip-icon" aria-hidden="true">⌁</span>
+            <div class="stat-chip-body">
+              <span class="stat-chip-label">Ranking</span>
+              <strong class="stat-chip-value" id="userRank">#--</strong>
+            </div>
+          </div>
+          <button type="button" class="btn-deposit" id="headerDeposit">Depositar</button>
+        </div>
+      </header>
+
+      <div class="app-visual-strip" aria-label="Destacados WFF">
+        <div class="app-visual-strip__track">
+          <span class="strip-chip strip-chip--accent">Mercados activos</span>
+          <span class="strip-chip">Freestyle</span>
+          <span class="strip-chip">Batallas</span>
+          <span class="strip-chip">Ranking global</span>
+          <span class="strip-chip">Canje premios</span>
+          <span class="strip-chip">Coins virtuales</span>
+          <span class="strip-chip">Comunidad</span>
+        </div>
+      </div>
+
+      <main class="layout">
+        <aside class="sidebar" aria-label="Navegación principal">
+          <div class="sidebar-brand">
+            <div class="sidebar-brand-mark">W</div>
+            <div class="sidebar-brand-text">
+              <span class="sidebar-brand-title">WFF</span>
+              <span class="sidebar-brand-sub">Freestyle fantasy</span>
+            </div>
+          </div>
+
+          <nav class="sidebar-nav">
+            <p class="sidebar-heading">Principal</p>
+            <button class="nav-btn active" type="button" data-view="inicio">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 10.5L12 3l9 7.5V21H3V10.5z" stroke-linejoin="round" />
+                  <path d="M9 21V12h6v9" />
+                </svg>
+              </span>
+              <span class="nav-label">Panel</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="eventos">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="5" width="18" height="16" rx="2" />
+                  <path d="M3 10h18M8 3v4M16 3v4" />
+                </svg>
+              </span>
+              <span class="nav-label">Eventos</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="predicciones">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19V5M8 19V9M12 19v-6M16 19V7M20 19v-4" />
+                </svg>
+              </span>
+              <span class="nav-label">Predicciones</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="ranking">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M8 21V10M12 21V3M16 21v-8" />
+                </svg>
+              </span>
+              <span class="nav-label">Ranking</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="premios">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 3l1.5 5H19l-4 3 1.5 5L12 15l-4.5 3L9 11 5 8h5.5L12 3z" />
+                </svg>
+              </span>
+              <span class="nav-label">Premios</span>
+            </button>
+
+            <p class="sidebar-heading sidebar-heading--spaced">Cuenta</p>
+            <button class="nav-btn" type="button" data-view="coins">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v10M9 10h4.5a1.5 1.5 0 010 3H9" />
+                </svg>
+              </span>
+              <span class="nav-label">Coins</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="comunidad">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                </svg>
+              </span>
+              <span class="nav-label">Comunidad</span>
+            </button>
+            <button class="nav-btn" type="button" data-view="perfil">
+              <span class="nav-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 20a8 8 0 0116 0" />
+                </svg>
+              </span>
+              <span class="nav-label">Perfil</span>
+            </button>
+          </nav>
+
+          <div class="sidebar-promo">
+            <p class="sidebar-promo-title">¿Primera vez?</p>
+            <p class="sidebar-promo-text">Haz una predicción simple y gana tus primeros puntos.</p>
+            <button type="button" class="sidebar-promo-btn" id="sidebarGoPredicciones">Ir a predicciones</button>
+          </div>
+        </aside>
+
+        <section class="content-shell">
+          <div class="content" id="app"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
